@@ -1,5 +1,5 @@
 # Razor Pages WebApp# 
-
+https://docs.microsoft.com/en-us/aspnet/core/tutorials/razor-pages/razor-pages-start?view=aspnetcore-5.0&tabs=visual-studio
 ## Prerequisites:
 * Visual Studio 2019 16.8 or later with the ASP.NET and web development workload
 * .NET 5.0 SDK or later
